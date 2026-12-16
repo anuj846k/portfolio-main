@@ -185,7 +185,7 @@ export const DATA = {
           icon: <Icons.globe className='size-3' />,
         },
       ],
-      image: 'https://www.scalocx.com/og.png',
+      image: 'https://scalo-three.vercel.app/og.png',
       video: '',
     },
     {
