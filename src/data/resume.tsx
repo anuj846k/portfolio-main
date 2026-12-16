@@ -39,7 +39,7 @@ export const DATA = {
       },
       X: {
         name: 'X',
-        url: 'https://x.com/anujxforge',
+        url: 'https://x.com/anujships',
         icon: Icons.x,
 
         navbar: true,
