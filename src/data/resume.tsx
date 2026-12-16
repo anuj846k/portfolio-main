@@ -162,7 +162,7 @@ export const DATA = {
     },
     {
       title: 'Scalo',
-      href: 'https://scalocx.com',
+      href: 'https://scalo-three.vercel.app',
       dates: '2026',
       active: true,
       description:
@@ -181,7 +181,7 @@ export const DATA = {
       links: [
         {
           type: 'Website',
-          href: 'https://scalocx.com',
+          href: 'https://scalo-three.vercel.app',
           icon: <Icons.globe className='size-3' />,
         },
       ],
